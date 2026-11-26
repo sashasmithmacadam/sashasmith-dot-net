@@ -13,7 +13,7 @@ I make [music]({{ '/music/' | url }}), [write]({{ '/writing/' | url }}) a lot, a
 
 [Success]({{ '/success/' | url }}), to me, is simply to keep creating for as long as I'm here.
 
-I recently released an EP — *[Running Down Dark Alleys Blind]({{ '/rddab/' | url }})*.
+I recently released an EP called *[Running Down Dark Alleys Blind]({{ '/rddab/' | url }})*.
 
 <p style="text-align: center;">
   <a href="{{ '/rddab/' | url }}" style="display: inline-block; line-height: 0;">
