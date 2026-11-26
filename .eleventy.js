@@ -166,8 +166,8 @@ module.exports = function (eleventyConfig) {
   // Accordion shortcode
   eleventyConfig.addPairedShortcode(
     "accordionItem",
-    (content, title) => `
-    <div class="accordion-item">
+    (content, title, id) => `
+    <div class="accordion-item"${id ? ` id="${id}"` : ""}>
       <button class="accordion-toggle" aria-expanded="false">
         → ${title}
         <span class="accordion-icon">+</span>

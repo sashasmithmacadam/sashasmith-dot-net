@@ -262,7 +262,8 @@
                 return;
             }
 
-            const target = document.getElementById(id);
+            const target = document.getElementById(id) ||
+                document.getElementById(id.replace(/\/$/, ""));
             const item = target?.closest(".accordion-item");
             if (!item) return;
 

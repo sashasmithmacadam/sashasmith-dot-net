@@ -82,7 +82,7 @@ Bourgeois once said:
 
 Highlighting how deeply intertwined the act of creation was with her identity and well-being.
 
-I often tell my girlfriend Marta that art is [my personal form of therapy]({{ '/about/#musician/' | url }}), it literally keeps me sane.
+I often tell my girlfriend Marta that art is [my personal form of therapy]({{ '/about/#musician' | url }}), it literally keeps me sane.
 
 These artists’ lives remind me that success in art is less about reaching a destination and more about the journey.
 

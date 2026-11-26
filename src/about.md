@@ -45,7 +45,7 @@ I'm moving again soon though!
 
 {% endaccordionItem %}
 
-{% accordionItem "Musician" %}
+{% accordionItem "Musician", "musician" %}
 
 If I had to pick a tag, it would be *singer-songwriter*.
 
@@ -86,7 +86,7 @@ I'm drawn to the crossroads of craft, intuition, and meaning.
 
 I'm not too attached to specific eras or sounds — gun to my head: late '60s & early '70s.
 
-Listen to my music here → **[Music]({{ '/projects/music/' | url }})**
+Listen to my music here → **[Music]({{ '/music/' | url }})**
 
 {% endaccordionItem %}
 
@@ -190,7 +190,7 @@ And I like that — [the fringes of society](https://seths.blog/2024/10/amplify
 
 {% endaccordionItem %}
 
-{% accordionItem "Solitude (I need it)" %}
+{% accordionItem "Solitude (I need it)", "solitude" %}
 
 Cal Newport, in *[Digital Minimalism](https://www.goodreads.com/book/show/40672036-digital-minimalism)*, references Kethledge and Erwin's definition of solitude from *[Lead Yourself First](https://www.goodreads.com/book/show/31451193-lead-yourself-first)*:
 
@@ -225,23 +225,21 @@ And sometimes what's needed is ditching balance altogether!
 
 {% endaccordionItem %}
 
-{% accordionItem "Runner" %}
+{% accordionItem "Runner", "runner" %}
 
-What solitude does for my mind, daily exercise does for my body.
+What solitude does for my mind, exercise does for my body.
 
-Every day at 12:30 — rain or shine — I head out to train.
+Most days, rain or shine, I train, either running or cycling.
 
-This isn't the same as my [solitude walks](https://www.goodreads.com/quotes/6005033-i-think-that-i-cannot-preserve-my-health-and-spirits), those feed the soul (they [aren't for exercise](https://www.goodreads.com/quotes/761360-the-walking-of-which-i-speak-has-nothing-in-it)) — while this is purely for physical well-being.
+For the runners, here are my PBs.
 
-I train in 3 sports:
+- 5K → [19:40](https://www.strava.com/activities/13591095112)
+- Half marathon → [1:33:42](https://www.strava.com/activities/18083119848)
+- [Behobia](https://www.behobia-sansebastian.com/en/) → [1:31:30](https://www.strava.com/activities/20913270134)
 
-- **Running**
-- **Cycling**
-- **Swimming** (still learning — your 4-year-old probably swims faster than me)
+I post all my training on [Strava](https://www.strava.com/athletes/19410393). It’s the only social media app I actually like. If you’re on it, let’s connect!
 
-For the runners: my fastest 5k is 20:12, and I recently ran the [Behobia](https://www.behobia-sansebastian.com/en/) in 1:32 (that's ~4:34/km for 20km).
-
-I post all my training on [Strava](https://www.strava.com/athletes/19410393) — the only social media app I actually like. If you're on it, let's connect!
+I go on [solitude walks](https://www.goodreads.com/quotes/6005033-i-think-that-i-cannot-preserve-my-health-and-spirits) too, though less often than I’d like. Those are different. They feed the soul. As Thoreau put it, [“The walking of which I speak has nothing in it akin to taking exercise”](https://www.goodreads.com/quotes/761360-the-walking-of-which-i-speak-has-nothing-in-it).
 
 {% endaccordionItem %}
 
@@ -293,7 +291,7 @@ Ok, that got a little weird.
 
 {% endaccordionItem %}
 
-{% accordionItem "Personal" %}
+{% accordionItem "Personal", "personal" %}
 
 I've been with my girlfriend Marta {% yearsSince2015 %} years. We met at one of my concerts — it was her birthday, there's even [video](https://youtu.be/_Ne4KKWkmUI?si=zZOizKaFYXKzcWzx&t=2460) of the moment, we look so young ❤
 
@@ -344,7 +342,7 @@ Ahead.
 
 {% endaccordionItem %}
 
-{% accordionItem "New Era" %}
+{% accordionItem "New Era", "new-era" %}
 
 I'm done chasing “making it” as a musician.
 

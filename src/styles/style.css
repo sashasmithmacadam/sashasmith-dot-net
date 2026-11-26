@@ -12,8 +12,8 @@
   --weight-bold: 700;
   --weight-black: 900;
 
-  --color-accent: #0969da;
-  --color-accent-hover: #065bbb;
+  --color-accent: #d72825;
+  --color-accent-hover: #b21d1a;
   --color-muted: #57606a;
   --color-muted-2: #6a737d;
   --color-light-border: #d3d3d3;
@@ -22,7 +22,7 @@
   --color-highlight: #fcbe11;
   --color-callout: #fcbf30a1;
   --background-color: #fbf7ee;
-  --figure-caption-color: #a8a8a8;
+  --figure-caption-color: #707070;
 
   --content-width: 750px;
   --spacing-xxs: 0.25rem;
@@ -230,6 +230,11 @@ a {
   color: var(--color-accent);
   text-decoration: none;
   transition: color 0.2s ease;
+}
+
+:root:not(.dark) main a {
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
 }
 
 a:hover,

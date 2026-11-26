@@ -21,6 +21,7 @@ module.exports = {
       );
       const date = new Date(name);
       return date.toLocaleDateString("en-US", {
+        timeZone: "UTC",
         year: "numeric",
         month: "short",
         day: "numeric",
