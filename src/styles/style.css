@@ -20,6 +20,7 @@
   --color-table-border: #d1d5da;
   --color-bg-muted: #f3eee4;
   --color-highlight: #fcbe11;
+  --color-highlight-text: #222222;
   --color-callout: #fcbf30a1;
   --background-color: #fbf7ee;
   --figure-caption-color: #707070;
@@ -80,15 +81,14 @@
 .dark {
   --font-heading-color: #e0e0e0;
   --font-body-color: #d6d6d6;
-  --color-accent: #6ea0ff;
-  --color-accent-hover: #8cb8ff;
+  --color-accent: #f95a54;
+  --color-accent-hover: #ff6d66;
   --color-muted: #a0a8b0;
   --color-muted-2: #8c9298;
   --color-light-border: #444;
   --color-table-border: #555;
   --color-bg-muted: #2a2a2a;
   --background-color: #1f1f1f;
-  --color-highlight: #d8b467;
   --color-callout: none;
   --figure-caption-color: #999;
 }
@@ -227,12 +227,13 @@ h6 {
 }
 
 a {
+  --color-highlight-text: #86251d;
   color: var(--color-accent);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
-:root:not(.dark) main a {
+main a {
   text-decoration: underline;
   text-underline-offset: 0.16em;
 }
@@ -426,10 +427,14 @@ small {
 
 ::-moz-selection {
   background: var(--color-highlight);
+  color: var(--color-highlight-text);
+  text-decoration-color: var(--color-highlight-text);
 }
 
 ::selection {
   background: var(--color-highlight);
+  color: var(--color-highlight-text);
+  text-decoration-color: var(--color-highlight-text);
 }
 
 /* ===== Layout ===== */
