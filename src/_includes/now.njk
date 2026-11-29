@@ -20,11 +20,45 @@ layout: "base.njk"
   {% endif %}
 {% endif %}
 
-{% set age = date | nowAge %}
-
 <p class="now-meta">
-  written {{ age }}{% if age != "today" %} ago{% endif %}{% if location %} from {{ location }}{% endif %}
+  written <time id="now-written-date" datetime="{{ date.toISOString().slice(0, 10) }}">on {{ title }}</time>{% if location %} from {{ location }}{% endif %}
 </p>
+
+<script>
+  (() => {
+    const writtenDate = document.getElementById("now-written-date");
+    const [year, month, day] = writtenDate.dateTime.split("-").map(Number);
+    const now = new Date();
+    // Use the visitor's calendar day, with UTC arithmetic to avoid DST shifts.
+    const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    const published = Date.UTC(year, month - 1, day);
+
+    if (today === published) {
+      writtenDate.textContent = "today";
+      return;
+    }
+    if (today < published) return;
+
+    let months = (now.getFullYear() - year) * 12 + now.getMonth() - (month - 1);
+    const monthAnniversary = (monthsLater) => {
+      const targetMonth = month - 1 + monthsLater;
+      const lastDay = new Date(Date.UTC(year, targetMonth + 1, 0)).getUTCDate();
+      return Date.UTC(year, targetMonth, Math.min(day, lastDay));
+    };
+
+    if (monthAnniversary(months) > today) months--;
+
+    const days = (today - monthAnniversary(months)) / 86400000;
+    const years = Math.floor(months / 12);
+    months %= 12;
+
+    const age = [];
+    if (years) age.push(`${years}y`);
+    if (months) age.push(`${months}m`);
+    if (days) age.push(`${days}d`);
+    writtenDate.textContent = `${age.join(" ")} ago`;
+  })();
+</script>
 
 <article class="now-content">
 
